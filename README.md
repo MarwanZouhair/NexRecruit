@@ -1,4 +1,5 @@
 # NexRecruit — Mobile App <!-- DEMO REBRAND -->
+Build Android: https://expo.dev/accounts/marwan-zouhair/projects/nexrecruit/builds/d9d7cdb8-bc6b-45dc-a49a-4599a6736e59
 
 A React Native / Expo mobile client for NexRecruit's AI-driven STEM recruiting platform. Candidates can browse jobs, receive push notifications, upload a CV, and manage their profile — all from iOS or Android. <!-- DEMO REBRAND -->
 
